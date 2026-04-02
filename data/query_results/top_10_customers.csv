@@ -1,0 +1,11 @@
+customer_name,customer_segment,region,total_orders,total_revenue,total_profit
+Divya Reddy,Corporate,South,5,716300.0,109050.0
+Rahul Gupta,Corporate,North,5,602550.0,89910.0
+Vikram Singh,Corporate,North,6,504800.0,84350.0
+Aarav Shah,Corporate,West,7,498175.0,62737.0
+Ravi Shankar,Corporate,South,5,488025.0,73827.0
+Pooja Verma,Consumer,West,6,305650.0,43690.0
+Priya Sharma,Consumer,South,6,190550.0,20200.0
+Kavya Menon,Consumer,South,4,148800.0,18812.0
+Anil Kapoor,Corporate,West,4,147400.0,21650.0
+Ananya Nair,Consumer,South,5,143840.0,19186.0

@@ -1,0 +1,5 @@
+product_name,category,sub_category,times_sold,revenue,total_profit,avg_discount_pct
+Sofa Set,Furniture,Furnishings,1,33750.0,-3375.0,25.0
+Standing Desk,Furniture,Tables,3,60000.0,-3375.0,20.0
+Filing Cabinet,Furniture,Storage,1,12000.0,-600.0,20.0
+Bookshelf,Furniture,Bookcases,1,6400.0,-400.0,20.0

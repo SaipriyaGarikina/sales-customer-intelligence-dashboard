@@ -1,0 +1,96 @@
+order_id,customer_id,customer_name,customer_segment,region,city,order_date,ship_date,product_id,product_name,category,sub_category,quantity,unit_price,discount,profit
+1001,C001,Aarav Shah,Corporate,West,Mumbai,2023-01-05,2023-01-08,P101,Laptop Pro 15,Technology,Laptops,2,55000,0.05,8250
+1002,C002,Priya Sharma,Consumer,South,Hyderabad,2023-01-10,2023-01-13,P102,Office Chair,Furniture,Chairs,1,12000,0.10,1800
+1003,C003,Rohan Mehta,Home Office,North,Delhi,2023-01-15,2023-01-18,P103,Stapler Pack,Office Supplies,Fasteners,5,500,0.00,150
+1004,C001,Aarav Shah,Corporate,West,Mumbai,2023-01-20,2023-01-23,P104,Wireless Mouse,Technology,Accessories,3,1500,0.05,337
+1005,C004,Sneha Patel,Consumer,West,Ahmedabad,2023-01-25,2023-01-28,P105,Bookshelf,Furniture,Bookcases,1,8000,0.20,-400
+1006,C005,Vikram Singh,Corporate,North,Delhi,2023-02-03,2023-02-06,P101,Laptop Pro 15,Technology,Laptops,1,55000,0.10,6875
+1007,C006,Ananya Nair,Consumer,South,Chennai,2023-02-08,2023-02-11,P106,Printer Ink,Office Supplies,Supplies,4,800,0.00,240
+1008,C002,Priya Sharma,Consumer,South,Hyderabad,2023-02-14,2023-02-17,P107,Standing Desk,Furniture,Tables,1,25000,0.15,-500
+1009,C007,Karan Joshi,Home Office,West,Pune,2023-02-20,2023-02-23,P108,Headphones,Technology,Accessories,2,3500,0.00,1050
+1010,C008,Divya Reddy,Corporate,South,Bangalore,2023-02-25,2023-02-28,P109,Tablet 10inch,Technology,Tablets,3,18000,0.05,4050
+1011,C009,Arjun Kumar,Consumer,East,Kolkata,2023-03-02,2023-03-05,P110,Pen Set,Office Supplies,Pens,10,200,0.00,100
+1012,C010,Meena Iyer,Home Office,South,Chennai,2023-03-08,2023-03-11,P111,Monitor 27inch,Technology,Monitors,1,22000,0.10,2750
+1013,C003,Rohan Mehta,Home Office,North,Delhi,2023-03-15,2023-03-18,P112,Filing Cabinet,Furniture,Storage,1,15000,0.20,-600
+1014,C005,Vikram Singh,Corporate,North,Delhi,2023-03-20,2023-03-23,P101,Laptop Pro 15,Technology,Laptops,3,55000,0.05,24750
+1015,C011,Pooja Verma,Consumer,West,Mumbai,2023-03-28,2023-03-31,P113,Desk Lamp,Office Supplies,Appliances,2,2000,0.00,600
+1016,C001,Aarav Shah,Corporate,West,Mumbai,2023-04-04,2023-04-07,P108,Headphones,Technology,Accessories,5,3500,0.10,1750
+1017,C012,Suresh Babu,Consumer,South,Hyderabad,2023-04-10,2023-04-13,P102,Office Chair,Furniture,Chairs,2,12000,0.10,3600
+1018,C006,Ananya Nair,Consumer,South,Chennai,2023-04-18,2023-04-21,P114,Notebook Pack,Office Supplies,Paper,8,300,0.00,240
+1019,C013,Rahul Gupta,Corporate,North,Noida,2023-04-24,2023-04-27,P109,Tablet 10inch,Technology,Tablets,2,18000,0.05,2700
+1020,C008,Divya Reddy,Corporate,South,Bangalore,2023-05-03,2023-05-06,P101,Laptop Pro 15,Technology,Laptops,4,55000,0.05,33000
+1021,C014,Neha Tiwari,Home Office,Central,Bhopal,2023-05-10,2023-05-13,P115,Whiteboard,Office Supplies,Art,1,3500,0.00,875
+1022,C002,Priya Sharma,Consumer,South,Hyderabad,2023-05-18,2023-05-21,P111,Monitor 27inch,Technology,Monitors,1,22000,0.15,2475
+1023,C015,Anil Kapoor,Corporate,West,Mumbai,2023-05-25,2023-05-28,P116,Conference Phone,Technology,Phones,2,8000,0.00,2400
+1024,C009,Arjun Kumar,Consumer,East,Kolkata,2023-06-02,2023-06-05,P117,Sofa Set,Furniture,Furnishings,1,45000,0.25,-3375
+1025,C010,Meena Iyer,Home Office,South,Chennai,2023-06-10,2023-06-13,P118,USB Hub,Technology,Accessories,4,1200,0.00,480
+1026,C011,Pooja Verma,Consumer,West,Mumbai,2023-06-18,2023-06-21,P102,Office Chair,Furniture,Chairs,3,12000,0.15,3060
+1027,C016,Ravi Shankar,Corporate,South,Bangalore,2023-06-25,2023-06-28,P101,Laptop Pro 15,Technology,Laptops,2,55000,0.10,13750
+1028,C003,Rohan Mehta,Home Office,North,Delhi,2023-07-04,2023-07-07,P119,Printer Laser,Technology,Printers,1,35000,0.05,5250
+1029,C012,Suresh Babu,Consumer,South,Hyderabad,2023-07-12,2023-07-15,P120,Water Bottle,Office Supplies,Supplies,6,500,0.00,150
+1030,C017,Kavya Menon,Consumer,South,Kochi,2023-07-20,2023-07-23,P107,Standing Desk,Furniture,Tables,1,25000,0.20,-1000
+1031,C005,Vikram Singh,Corporate,North,Delhi,2023-07-28,2023-07-31,P116,Conference Phone,Technology,Phones,3,8000,0.05,2850
+1032,C018,Sanjay Mishra,Home Office,Central,Lucknow,2023-08-05,2023-08-08,P121,Webcam HD,Technology,Accessories,2,4500,0.00,1350
+1033,C001,Aarav Shah,Corporate,West,Mumbai,2023-08-14,2023-08-17,P109,Tablet 10inch,Technology,Tablets,4,18000,0.05,5400
+1034,C019,Deepa Pillai,Consumer,South,Trivandrum,2023-08-22,2023-08-25,P113,Desk Lamp,Office Supplies,Appliances,3,2000,0.10,540
+1035,C013,Rahul Gupta,Corporate,North,Noida,2023-08-30,2023-09-02,P101,Laptop Pro 15,Technology,Laptops,5,55000,0.05,41250
+1036,C020,Preethi Raj,Consumer,South,Chennai,2023-09-06,2023-09-09,P122,Ergonomic Chair,Furniture,Chairs,1,18000,0.10,2250
+1037,C006,Ananya Nair,Consumer,South,Chennai,2023-09-14,2023-09-17,P118,USB Hub,Technology,Accessories,6,1200,0.05,456
+1038,C015,Anil Kapoor,Corporate,West,Mumbai,2023-09-22,2023-09-25,P119,Printer Laser,Technology,Printers,2,35000,0.10,8750
+1039,C004,Sneha Patel,Consumer,West,Ahmedabad,2023-09-30,2023-10-03,P123,Notebook Stand,Office Supplies,Supplies,4,1500,0.00,600
+1040,C016,Ravi Shankar,Corporate,South,Bangalore,2023-10-08,2023-10-11,P108,Headphones,Technology,Accessories,3,3500,0.05,997
+1041,C007,Karan Joshi,Home Office,West,Pune,2023-10-16,2023-10-19,P111,Monitor 27inch,Technology,Monitors,2,22000,0.10,5500
+1042,C008,Divya Reddy,Corporate,South,Bangalore,2023-10-24,2023-10-27,P124,4K Monitor,Technology,Monitors,1,45000,0.05,6750
+1043,C009,Arjun Kumar,Consumer,East,Kolkata,2023-11-01,2023-11-04,P114,Notebook Pack,Office Supplies,Paper,12,300,0.00,360
+1044,C017,Kavya Menon,Consumer,South,Kochi,2023-11-09,2023-11-12,P101,Laptop Pro 15,Technology,Laptops,2,55000,0.05,16500
+1045,C002,Priya Sharma,Consumer,South,Hyderabad,2023-11-17,2023-11-20,P125,Ergonomic Mouse,Technology,Accessories,3,2500,0.00,1125
+1046,C018,Sanjay Mishra,Home Office,Central,Lucknow,2023-11-25,2023-11-28,P102,Office Chair,Furniture,Chairs,2,12000,0.15,2040
+1047,C010,Meena Iyer,Home Office,South,Chennai,2023-12-04,2023-12-07,P119,Printer Laser,Technology,Printers,1,35000,0.10,4375
+1048,C011,Pooja Verma,Consumer,West,Mumbai,2023-12-12,2023-12-15,P126,Calendar Set,Office Supplies,Paper,5,400,0.00,200
+1049,C001,Aarav Shah,Corporate,West,Mumbai,2023-12-20,2023-12-23,P101,Laptop Pro 15,Technology,Laptops,3,55000,0.05,24750
+1050,C013,Rahul Gupta,Corporate,North,Noida,2023-12-28,2023-12-31,P124,4K Monitor,Technology,Monitors,2,45000,0.10,11250
+1051,C003,Rohan Mehta,Home Office,North,Delhi,2024-01-05,2024-01-08,P121,Webcam HD,Technology,Accessories,3,4500,0.00,2025
+1052,C014,Neha Tiwari,Home Office,Central,Bhopal,2024-01-14,2024-01-17,P115,Whiteboard,Office Supplies,Art,2,3500,0.05,875
+1053,C019,Deepa Pillai,Consumer,South,Trivandrum,2024-01-22,2024-01-25,P102,Office Chair,Furniture,Chairs,1,12000,0.10,1800
+1054,C016,Ravi Shankar,Corporate,South,Bangalore,2024-01-30,2024-02-02,P101,Laptop Pro 15,Technology,Laptops,4,55000,0.05,33000
+1055,C020,Preethi Raj,Consumer,South,Chennai,2024-02-07,2024-02-10,P118,USB Hub,Technology,Accessories,5,1200,0.00,600
+1056,C005,Vikram Singh,Corporate,North,Delhi,2024-02-15,2024-02-18,P124,4K Monitor,Technology,Monitors,3,45000,0.10,16875
+1057,C007,Karan Joshi,Home Office,West,Pune,2024-02-23,2024-02-26,P122,Ergonomic Chair,Furniture,Chairs,2,18000,0.15,3780
+1058,C011,Pooja Verma,Consumer,West,Mumbai,2024-03-04,2024-03-07,P108,Headphones,Technology,Accessories,4,3500,0.05,1330
+1059,C012,Suresh Babu,Consumer,South,Hyderabad,2024-03-12,2024-03-15,P101,Laptop Pro 15,Technology,Laptops,1,55000,0.10,6875
+1060,C004,Sneha Patel,Consumer,West,Ahmedabad,2024-03-20,2024-03-23,P107,Standing Desk,Furniture,Tables,1,25000,0.25,-1875
+1061,C015,Anil Kapoor,Corporate,West,Mumbai,2024-03-28,2024-03-31,P116,Conference Phone,Technology,Phones,4,8000,0.05,4800
+1062,C008,Divya Reddy,Corporate,South,Bangalore,2024-04-05,2024-04-08,P119,Printer Laser,Technology,Printers,3,35000,0.05,15750
+1063,C017,Kavya Menon,Consumer,South,Kochi,2024-04-14,2024-04-17,P125,Ergonomic Mouse,Technology,Accessories,2,2500,0.10,562
+1064,C001,Aarav Shah,Corporate,West,Mumbai,2024-04-22,2024-04-25,P124,4K Monitor,Technology,Monitors,2,45000,0.05,13500
+1065,C009,Arjun Kumar,Consumer,East,Kolkata,2024-04-30,2024-05-03,P102,Office Chair,Furniture,Chairs,2,12000,0.10,3600
+1066,C006,Ananya Nair,Consumer,South,Chennai,2024-05-08,2024-05-11,P101,Laptop Pro 15,Technology,Laptops,2,55000,0.10,13750
+1067,C013,Rahul Gupta,Corporate,North,Noida,2024-05-16,2024-05-19,P121,Webcam HD,Technology,Accessories,4,4500,0.05,1710
+1068,C018,Sanjay Mishra,Home Office,Central,Lucknow,2024-05-24,2024-05-27,P111,Monitor 27inch,Technology,Monitors,2,22000,0.10,5500
+1069,C020,Preethi Raj,Consumer,South,Chennai,2024-06-02,2024-06-05,P126,Calendar Set,Office Supplies,Paper,10,400,0.00,400
+1070,C002,Priya Sharma,Consumer,South,Hyderabad,2024-06-10,2024-06-13,P109,Tablet 10inch,Technology,Tablets,3,18000,0.05,4050
+1071,C014,Neha Tiwari,Home Office,Central,Bhopal,2024-06-18,2024-06-21,P115,Whiteboard,Office Supplies,Art,3,3500,0.00,2625
+1072,C016,Ravi Shankar,Corporate,South,Bangalore,2024-06-26,2024-06-29,P101,Laptop Pro 15,Technology,Laptops,3,55000,0.05,24750
+1073,C010,Meena Iyer,Home Office,South,Chennai,2024-07-04,2024-07-07,P122,Ergonomic Chair,Furniture,Chairs,1,18000,0.10,2250
+1074,C005,Vikram Singh,Corporate,North,Delhi,2024-07-12,2024-07-15,P119,Printer Laser,Technology,Printers,2,35000,0.05,10500
+1075,C019,Deepa Pillai,Consumer,South,Trivandrum,2024-07-20,2024-07-23,P113,Desk Lamp,Office Supplies,Appliances,4,2000,0.00,1200
+1076,C003,Rohan Mehta,Home Office,North,Delhi,2024-07-28,2024-07-31,P108,Headphones,Technology,Accessories,3,3500,0.05,997
+1077,C011,Pooja Verma,Consumer,West,Mumbai,2024-08-06,2024-08-09,P101,Laptop Pro 15,Technology,Laptops,2,55000,0.10,13750
+1078,C007,Karan Joshi,Home Office,West,Pune,2024-08-14,2024-08-17,P118,USB Hub,Technology,Accessories,6,1200,0.00,720
+1079,C012,Suresh Babu,Consumer,South,Hyderabad,2024-08-22,2024-08-25,P124,4K Monitor,Technology,Monitors,1,45000,0.05,6750
+1080,C015,Anil Kapoor,Corporate,West,Mumbai,2024-08-30,2024-09-02,P116,Conference Phone,Technology,Phones,5,8000,0.05,5700
+1081,C004,Sneha Patel,Consumer,West,Ahmedabad,2024-09-07,2024-09-10,P122,Ergonomic Chair,Furniture,Chairs,2,18000,0.20,-720
+1082,C008,Divya Reddy,Corporate,South,Bangalore,2024-09-15,2024-09-18,P101,Laptop Pro 15,Technology,Laptops,6,55000,0.05,49500
+1083,C017,Kavya Menon,Consumer,South,Kochi,2024-09-23,2024-09-26,P111,Monitor 27inch,Technology,Monitors,1,22000,0.10,2750
+1084,C001,Aarav Shah,Corporate,West,Mumbai,2024-10-01,2024-10-04,P119,Printer Laser,Technology,Printers,2,35000,0.10,8750
+1085,C009,Arjun Kumar,Consumer,East,Kolkata,2024-10-09,2024-10-12,P125,Ergonomic Mouse,Technology,Accessories,5,2500,0.00,1875
+1086,C013,Rahul Gupta,Corporate,North,Noida,2024-10-17,2024-10-20,P101,Laptop Pro 15,Technology,Laptops,4,55000,0.05,33000
+1087,C006,Ananya Nair,Consumer,South,Chennai,2024-10-25,2024-10-28,P109,Tablet 10inch,Technology,Tablets,2,18000,0.10,4500
+1088,C018,Sanjay Mishra,Home Office,Central,Lucknow,2024-11-02,2024-11-05,P102,Office Chair,Furniture,Chairs,3,12000,0.10,5400
+1089,C020,Preethi Raj,Consumer,South,Chennai,2024-11-10,2024-11-13,P121,Webcam HD,Technology,Accessories,3,4500,0.05,1282
+1090,C002,Priya Sharma,Consumer,South,Hyderabad,2024-11-18,2024-11-21,P124,4K Monitor,Technology,Monitors,2,45000,0.10,11250
+1091,C016,Ravi Shankar,Corporate,South,Bangalore,2024-11-26,2024-11-29,P108,Headphones,Technology,Accessories,4,3500,0.05,1330
+1092,C014,Neha Tiwari,Home Office,Central,Bhopal,2024-12-04,2024-12-07,P119,Printer Laser,Technology,Printers,1,35000,0.10,4375
+1093,C011,Pooja Verma,Consumer,West,Mumbai,2024-12-12,2024-12-15,P101,Laptop Pro 15,Technology,Laptops,3,55000,0.05,24750
+1094,C010,Meena Iyer,Home Office,South,Chennai,2024-12-20,2024-12-23,P116,Conference Phone,Technology,Phones,2,8000,0.00,2400
+1095,C005,Vikram Singh,Corporate,North,Delhi,2024-12-28,2024-12-31,P124,4K Monitor,Technology,Monitors,4,45000,0.10,22500

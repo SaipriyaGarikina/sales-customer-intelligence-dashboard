@@ -1,0 +1,3 @@
+order_year,total_orders,unique_customers,total_revenue,total_profit,avg_order_value
+2023,49,20,1883040.0,252000.0,38429.39
+2024,45,20,2572000.0,371091.0,57155.56

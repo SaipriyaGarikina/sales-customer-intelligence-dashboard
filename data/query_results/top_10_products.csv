@@ -1,0 +1,11 @@
+product_name,category,units_sold,total_revenue,total_profit,avg_margin_pct
+Laptop Pro 15,Technology,47,2359500.0,368500.0,15.59
+4K Monitor,Technology,15,616500.0,88875.0,14.7
+Printer Laser,Technology,12,388500.0,57750.0,14.7
+Tablet 10Inch,Technology,14,237600.0,20700.0,9.09
+Office Chair,Furniture,14,148200.0,21300.0,14.76
+Monitor 27Inch,Technology,7,137500.0,18975.0,13.76
+Conference Phone,Technology,16,123200.0,18150.0,14.66
+Ergonomic Chair,Furniture,6,91800.0,7560.0,9.41
+Headphones,Technology,21,69300.0,7454.0,11.02
+Standing Desk,Furniture,3,60000.0,-3375.0,-5.78
